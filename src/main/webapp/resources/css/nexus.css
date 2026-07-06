@@ -1,0 +1,78 @@
+/******************************************************************************
+ * Nexus CSS
+ * ----------------------------------------------------------------------------
+ * Project : Nexus
+ * File    : nexus.css
+ * Purpose : Application specific styles.
+ *
+ * NOTE:
+ * - Use Bootstrap 5 utility classes whenever possible.
+ * - Only add styles that are specific to Nexus.
+ ******************************************************************************/
+
+/******************************************************************************
+ * Typography
+ ******************************************************************************/
+
+.nexus-page-title{font-size:32px;font-weight:700;}
+.nexus-section-title{font-size:24px;font-weight:600;}
+.nexus-subtitle{font-size:16px;color:#6c757d;}
+.nexus-small-text{font-size:12px;}
+.nexus-required{color:#dc3545;}
+.nexus-text-monospace{font-family:Consolas,Monaco,monospace;}
+
+/******************************************************************************
+ * Layout
+ ******************************************************************************/
+
+.nexus-page{padding:24px;}
+.nexus-section{margin-bottom:32px;}
+.nexus-toolbar{margin-bottom:16px;}
+.nexus-content{margin-top:16px;}
+.nexus-divider{margin:24px 0;}
+
+/******************************************************************************
+ * Cards
+ ******************************************************************************/
+
+.nexus-card-header{font-weight:600;}
+.nexus-card-hover{transition:all .20s ease-in-out;}
+
+.nexus-card-hover:hover{
+    transform:translateY(-2px);
+}
+
+/******************************************************************************
+ * Forms
+ ******************************************************************************/
+
+.nexus-field-label{font-weight:600;}
+.nexus-field-required{border-left:3px solid #dc3545;}
+.nexus-field-readonly{background-color:#f8f9fa;}
+.nexus-form-section{margin-bottom:24px;}
+
+/******************************************************************************
+ * Tables
+ ******************************************************************************/
+
+.nexus-table-actions{white-space:nowrap;width:1%;}
+.nexus-table-center{text-align:center;}
+.nexus-table-number{text-align:right;}
+.nexus-table-nowrap{white-space:nowrap;}
+
+/******************************************************************************
+ * Status Colors
+ ******************************************************************************/
+
+.nexus-status-success{color:#198754;}
+.nexus-status-warning{color:#ffc107;}
+.nexus-status-danger{color:#dc3545;}
+.nexus-status-info{color:#0dcaf0;}
+
+/******************************************************************************
+ * Utilities
+ ******************************************************************************/
+
+.nexus-clickable{cursor:pointer;}
+.nexus-hidden{display:none;}
+.nexus-pre-wrap{white-space:pre-wrap;}

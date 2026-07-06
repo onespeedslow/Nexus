@@ -1,6 +1,26 @@
-# Nexus
+# <p align="center">Nexus</p>
 
-Nexus is a Jakarta EE web application built as a long-term learning and development project. Its purpose is to create a reusable enterprise-style foundation while improving Java, web development, deployment, and software architecture skills.
+<p align="center">
+  <img src="docs/images/logo/ozze.png" alt="Nexus Logo" width="180">
+</p>
+
+<p align="center">
+  <strong>Reusable Enterprise Jakarta EE Application Template</strong>
+</p>
+
+<p align="center">
+  Build once. Reuse everywhere.
+</p>
+
+---
+
+## Overview
+
+Nexus is a reusable enterprise Jakarta EE application template designed to provide a clean, scalable, and maintainable foundation for building modern Java web applications.
+
+The project emphasizes professional software architecture, standardized development practices, reusable components, and long-term maintainability while following enterprise development principles.
+
+---
 
 ## Technology Stack
 
@@ -11,67 +31,55 @@ Nexus is a Jakarta EE web application built as a long-term learning and developm
 * Payara Server
 * IntelliJ IDEA Ultimate
 * Bootstrap 5
-* jQuery
 * Bootstrap Icons
+* jQuery
 * DataTables
-* MySQL (planned)
+* MySQL *(planned)*
 
-## Current Features
+---
 
-* Clean enterprise-style package structure
-* Configured Payara local server
-* Working JSP home page
-* Working HelloServlet
-* Bootstrap and jQuery integrated
-* Bootstrap Icons integrated
-* DataTables ready
-* Local development environment configured
+## Engineering Principles
 
-## Project Structure
+* Build reusable framework components.
+* Favor convention over configuration.
+* Design for maintainability.
+* Keep architecture simple and consistent.
+* Separate responsibilities between application layers.
+* Build features only when they provide value.
+* Document architectural decisions.
+* Continuously improve the project.
 
-```text
-src/main/java
-    com.nexus
-        dao
-        form
-        servlet
-        util
-        vo
+---
 
-src/main/resources
+## Documentation
 
-src/main/webapp
-    css
-    js
-    images
-    fonts
-    view
-    WEB-INF
-```
+Complete project documentation is available in the `docs` directory.
 
-## Running the Project
+| Documentation  | Description                                        |
+| -------------- | -------------------------------------------------- |
+| Architecture   | Core application architecture and technical design |
+| Development    | Development processes and workflow                 |
+| Known Issues   | Current issues and project limitations             |
+| Releases       | Project release history                            |
+| Roadmap        | Long-term project vision and capabilities          |
+| Setup          | Development environment configuration              |
+| Specifications | Functional specifications for application modules  |
+| Standards      | Development and coding standards                   |
 
-1. Open the project in IntelliJ IDEA Ultimate.
-2. Start the local Payara server.
-3. Deploy the `Nexus:war exploded` artifact.
-4. Browse to:
+For a complete documentation index, see **`docs/README.md`**.
 
-```
-http://localhost:8080/Nexus/
-```
+---
 
-Servlet test:
+## Project Status
 
-```
-http://localhost:8080/Nexus/hello
-```
+**Status:** Active Development
 
-## Roadmap
+Nexus is currently focused on establishing a production-quality enterprise foundation that can be reused across future Jakarta EE applications.
 
-* Connect MySQL
-* Build DAO layer
-* Implement CRUD operations
-* Add authentication and authorization
-* Develop reusable utility classes
-* Create a reusable Jakarta EE project template
-* Improve deployment and DevOps workflow
+For upcoming capabilities and project direction, see **`docs/roadmap/ROADMAP.md`**.
+
+---
+
+## License
+
+This project is licensed under the terms specified in the repository license.
