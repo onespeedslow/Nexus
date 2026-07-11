@@ -16,7 +16,7 @@
                     <a class="nav-link active" href="${ctx}/dashboard">Dashboard</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="#">Users</a>
+                    <a class="nav-link" href="${ctx}/user">User</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="#">Administration</a>

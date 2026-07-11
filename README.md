@@ -18,13 +18,13 @@
 
 Nexus is a reusable enterprise Jakarta EE application template designed to provide a clean, scalable, and maintainable foundation for building modern Java web applications.
 
-The project emphasizes professional software architecture, standardized development practices, reusable components, and long-term maintainability while following enterprise development principles.
+The project emphasizes professional software architecture, standardized development practices, reusable components, and long-term maintainability through enterprise development principles.
 
 ---
 
 ## Technology Stack
 
-* Java
+* Java 21
 * Jakarta EE
 * JSP
 * Servlets
@@ -34,7 +34,8 @@ The project emphasizes professional software architecture, standardized developm
 * Bootstrap Icons
 * jQuery
 * DataTables
-* MySQL *(planned)*
+* Log4j2
+* MySQL *(planned for Phase 2)*
 
 ---
 
@@ -75,6 +76,8 @@ For a complete documentation index, see **`docs/README.md`**.
 **Status:** Active Development
 
 Nexus is currently focused on establishing a production-quality enterprise foundation that can be reused across future Jakarta EE applications.
+
+**Current Milestone:** Phase 1 – Foundation
 
 For upcoming capabilities and project direction, see **`docs/roadmap/ROADMAP.md`**.
 

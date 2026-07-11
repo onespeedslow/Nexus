@@ -18,6 +18,7 @@ public final class Constants {
     public static final String HTML_ACTION = "htmlAction";
     //pages
     public static final String DASHBOARD_PAGE = "/WEB-INF/jsp/dashboard/dashboard.jsp";
+    public static final String USER_PAGE = "/WEB-INF/jsp/user/user.jsp";
 
     //forms
     //forwards

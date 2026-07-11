@@ -4,11 +4,11 @@
 
 ## Version 0.1.0
 
-**Release Date:** July 5, 2026
+**Release Date:** July 11, 2026
 
 ### Overview
 
-This release establishes the foundation of the Nexus Enterprise Business Management Platform. The project architecture has been redesigned to support modular development, enterprise best practices, and long-term scalability.
+This release establishes the foundation of the Nexus enterprise application platform. The project architecture has been redesigned to support modular development, enterprise best practices, and long-term scalability.
 
 ### Added
 
@@ -23,6 +23,10 @@ This release establishes the foundation of the Nexus Enterprise Business Managem
 * Error page structure.
 * Dashboard servlet as the application's entry point.
 * Application documentation, roadmap, standards, and setup directories.
+* Application version management using `version.properties`.
+* Log4j2 logging framework.
+* Upgraded the project to JDK 21.
+* GitHub SSH workflow documentation.
 
 ### Changed
 
@@ -30,8 +34,7 @@ This release establishes the foundation of the Nexus Enterprise Business Managem
 * Reorganized JSP files into module-specific directories.
 * Renamed the shared JSP directory from `includes` to `common`.
 * Replaced the previous application entry point with `DashboardServlet`.
-* Moved application configuration into the `common.config` package.
-* Renamed `VersionUtil` to `ApplicationConfig`.
+* Centralized application version initialization through `ApplicationListener` using `version.properties`.
 * Moved `VersionVo` into the application configuration package.
 * Reorganized project documentation into dedicated folders for architecture, specifications, standards, setup, roadmap, and releases.
 
@@ -55,9 +58,8 @@ Nexus now provides:
 
 ### Planned for Version 0.2.0
 
-* Complete application shell.
-* About page.
-* Dynamic application version information.
-* Navigation improvements.
-* Logging framework integration.
-* Initial Users module.
+* MySQL integration.
+* Database schema.
+* DAO framework.
+* Initial data access layer.
+* First business module.

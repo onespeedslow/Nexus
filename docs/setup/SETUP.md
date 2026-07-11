@@ -1,3 +1,8 @@
+Last Updated
+
+Version: 0.1.0
+Last Updated: July 2026
+
 # Nexus Setup Guide
 
 This document contains the steps required to configure a development environment for the Nexus project and any future Jakarta EE projects created from this template.
@@ -29,23 +34,23 @@ Current development environment:
 * Git for Windows
 * GitHub
 * Windows OpenSSH Authentication Agent
-* Java Development Kit (JDK)
-* Payara Server *(version to be documented)*
-* MySQL Workbench *(version to be documented)*
+* Java Development Kit 21
+* Payara Server
+* MySQL Workbench
 
 ---
 
-# 2. Software Requirements
+# 2. Verified Development Environment
 
 Document the versions used by the project.
 
-| Software               | Version |
-| ---------------------- | ------- |
-| Java                   | TBD     |
-| IntelliJ IDEA Ultimate | TBD     |
-| Payara Server          | TBD     |
-| Git                    | TBD     |
-| MySQL Workbench        | TBD     |
+| Software               | Version                |
+| ---------------------- |------------------------|
+| Java                   | Java 21.0.11           |
+| IntelliJ IDEA Ultimate | 2026.1.4               |
+| Payara Server          | Payara 6.2025.1        |
+| Git                    | Git 2.53.0             |
+| MySQL Workbench        | MySQL Workbench 8.0.30 |
 
 ---
 
@@ -219,7 +224,10 @@ WEB-INF/classes
 
 ## Deployment
 
-Deploy the exploded WAR to the configured Payara server.
+- Deploy the exploded WAR artifact to the configured Payara server.
+- Verify the configured context root.
+- Confirm the Dashboard loads successfully.
+- Verify the application starts without deployment errors.
 
 Deployment instructions will be expanded as the project evolves.
 
@@ -256,7 +264,7 @@ fatal: Could not read from remote repository.
 
 ### Cause
 
-Git was using an SSH client that was not communicate with the Windows OpenSSH Authentication Agent.
+Git was using an SSH client that was not communicating with the Windows OpenSSH Authentication Agent.
 
 ### Solution
 
@@ -304,7 +312,7 @@ Items to document as Nexus evolves:
 
 * Payara installation
 * MySQL configuration
-* Logging framework (SLF4J / Logback)
+* Logging framework (Advanced Log4j2 configuration)
 * Maven migration
 * IntelliJ plugins
 * Deployment workflow

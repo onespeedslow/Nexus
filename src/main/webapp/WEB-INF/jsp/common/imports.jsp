@@ -10,5 +10,6 @@
 <%-- js --%>
 <script src="${ctx}/resources/js/jquery-4.0.0.min.js"></script>
 <script src="${ctx}/resources/js/bootstrap-5.3.8.bundle.min.js"></script>
+<script src="${ctx}/resources/js/jquery.validate-1.22.1.min.js"></script>
 <script src="${ctx}/resources/js/nexus.js"></script>
 <script src="${ctx}/resources/js/util.js"></script>
